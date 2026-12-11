@@ -138,7 +138,7 @@
     "macos"
   ],
   "dependencies": {
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "mammoth": "^1.13.0",
     "undici": "^7.30.1"
   },
